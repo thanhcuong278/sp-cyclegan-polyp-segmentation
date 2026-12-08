@@ -1,0 +1,30 @@
+# === Model Checkpoints & Weights (Hosted on GitHub Releases) ===
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# === Generated Synthetic Datasets (Hosted on GitHub Releases) ===
+results/SP_CycleGAN/fake_data_output/
+
+# === Raw Medical Datasets (Not redistributed due to dataset licenses) ===
+data/
+datasets/
+CVC-ClinicDB/
+Kvasir-SEG/
+
+# === Release Archives (Local staging) ===
+*.zip
+*.tar.gz
+
+# === Python / Jupyter / OS Artifacts ===
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+*.log
+release_assets/

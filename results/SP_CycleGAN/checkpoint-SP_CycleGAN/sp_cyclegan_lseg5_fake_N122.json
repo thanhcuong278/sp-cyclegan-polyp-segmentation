@@ -1,0 +1,997 @@
+{
+  "experiment": "sp_cyclegan_lseg5",
+  "n_target": 122,
+  "n_generated": 122,
+  "output_size": [
+    384,
+    384
+  ],
+  "dice_mean": 0.8659,
+  "dice_median": 0.9128,
+  "dice_std": 0.1253,
+  "dice_p25": 0.8277,
+  "dice_p75": 0.9539,
+  "dice_min": 0.3683,
+  "dice_max": 0.9824,
+  "dice_threshold": 0.3,
+  "pass_rate": 1.0,
+  "generated_at": "2026-05-22 04:04:13",
+  "images": [
+    {
+      "stem": "1",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/1.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/1.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/1.png",
+      "dice": 0.9023,
+      "status": "pass"
+    },
+    {
+      "stem": "102",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/102.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/102.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/102.png",
+      "dice": 0.9319,
+      "status": "pass"
+    },
+    {
+      "stem": "104",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/104.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/104.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/104.png",
+      "dice": 0.9442,
+      "status": "pass"
+    },
+    {
+      "stem": "116",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/116.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/116.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/116.png",
+      "dice": 0.9399,
+      "status": "pass"
+    },
+    {
+      "stem": "117",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/117.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/117.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/117.png",
+      "dice": 0.953,
+      "status": "pass"
+    },
+    {
+      "stem": "121",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/121.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/121.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/121.png",
+      "dice": 0.9691,
+      "status": "pass"
+    },
+    {
+      "stem": "127",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/127.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/127.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/127.png",
+      "dice": 0.7465,
+      "status": "pass"
+    },
+    {
+      "stem": "13",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/13.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/13.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/13.png",
+      "dice": 0.9667,
+      "status": "pass"
+    },
+    {
+      "stem": "130",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/130.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/130.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/130.png",
+      "dice": 0.7799,
+      "status": "pass"
+    },
+    {
+      "stem": "139",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/139.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/139.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/139.png",
+      "dice": 0.9795,
+      "status": "pass"
+    },
+    {
+      "stem": "14",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/14.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/14.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/14.png",
+      "dice": 0.7332,
+      "status": "pass"
+    },
+    {
+      "stem": "141",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/141.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/141.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/141.png",
+      "dice": 0.9722,
+      "status": "pass"
+    },
+    {
+      "stem": "142",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/142.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/142.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/142.png",
+      "dice": 0.9211,
+      "status": "pass"
+    },
+    {
+      "stem": "146",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/146.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/146.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/146.png",
+      "dice": 0.8573,
+      "status": "pass"
+    },
+    {
+      "stem": "153",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/153.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/153.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/153.png",
+      "dice": 0.9461,
+      "status": "pass"
+    },
+    {
+      "stem": "168",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/168.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/168.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/168.png",
+      "dice": 0.9621,
+      "status": "pass"
+    },
+    {
+      "stem": "180",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/180.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/180.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/180.png",
+      "dice": 0.8862,
+      "status": "pass"
+    },
+    {
+      "stem": "181",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/181.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/181.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/181.png",
+      "dice": 0.9674,
+      "status": "pass"
+    },
+    {
+      "stem": "182",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/182.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/182.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/182.png",
+      "dice": 0.9614,
+      "status": "pass"
+    },
+    {
+      "stem": "201",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/201.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/201.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/201.png",
+      "dice": 0.8181,
+      "status": "pass"
+    },
+    {
+      "stem": "202",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/202.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/202.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/202.png",
+      "dice": 0.5023,
+      "status": "pass"
+    },
+    {
+      "stem": "207",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/207.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/207.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/207.png",
+      "dice": 0.7951,
+      "status": "pass"
+    },
+    {
+      "stem": "213",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/213.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/213.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/213.png",
+      "dice": 0.8407,
+      "status": "pass"
+    },
+    {
+      "stem": "214",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/214.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/214.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/214.png",
+      "dice": 0.9292,
+      "status": "pass"
+    },
+    {
+      "stem": "216",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/216.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/216.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/216.png",
+      "dice": 0.9269,
+      "status": "pass"
+    },
+    {
+      "stem": "220",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/220.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/220.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/220.png",
+      "dice": 0.972,
+      "status": "pass"
+    },
+    {
+      "stem": "223",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/223.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/223.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/223.png",
+      "dice": 0.9361,
+      "status": "pass"
+    },
+    {
+      "stem": "225",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/225.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/225.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/225.png",
+      "dice": 0.9597,
+      "status": "pass"
+    },
+    {
+      "stem": "227",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/227.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/227.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/227.png",
+      "dice": 0.9382,
+      "status": "pass"
+    },
+    {
+      "stem": "231",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/231.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/231.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/231.png",
+      "dice": 0.8956,
+      "status": "pass"
+    },
+    {
+      "stem": "233",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/233.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/233.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/233.png",
+      "dice": 0.9368,
+      "status": "pass"
+    },
+    {
+      "stem": "244",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/244.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/244.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/244.png",
+      "dice": 0.7318,
+      "status": "pass"
+    },
+    {
+      "stem": "254",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/254.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/254.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/254.png",
+      "dice": 0.917,
+      "status": "pass"
+    },
+    {
+      "stem": "260",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/260.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/260.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/260.png",
+      "dice": 0.9567,
+      "status": "pass"
+    },
+    {
+      "stem": "261",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/261.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/261.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/261.png",
+      "dice": 0.9715,
+      "status": "pass"
+    },
+    {
+      "stem": "264",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/264.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/264.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/264.png",
+      "dice": 0.9684,
+      "status": "pass"
+    },
+    {
+      "stem": "273",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/273.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/273.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/273.png",
+      "dice": 0.9127,
+      "status": "pass"
+    },
+    {
+      "stem": "28",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/28.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/28.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/28.png",
+      "dice": 0.9482,
+      "status": "pass"
+    },
+    {
+      "stem": "281",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/281.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/281.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/281.png",
+      "dice": 0.9533,
+      "status": "pass"
+    },
+    {
+      "stem": "282",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/282.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/282.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/282.png",
+      "dice": 0.8279,
+      "status": "pass"
+    },
+    {
+      "stem": "284",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/284.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/284.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/284.png",
+      "dice": 0.9296,
+      "status": "pass"
+    },
+    {
+      "stem": "285",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/285.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/285.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/285.png",
+      "dice": 0.7982,
+      "status": "pass"
+    },
+    {
+      "stem": "286",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/286.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/286.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/286.png",
+      "dice": 0.8276,
+      "status": "pass"
+    },
+    {
+      "stem": "292",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/292.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/292.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/292.png",
+      "dice": 0.6775,
+      "status": "pass"
+    },
+    {
+      "stem": "293",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/293.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/293.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/293.png",
+      "dice": 0.614,
+      "status": "pass"
+    },
+    {
+      "stem": "30",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/30.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/30.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/30.png",
+      "dice": 0.8685,
+      "status": "pass"
+    },
+    {
+      "stem": "304",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/304.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/304.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/304.png",
+      "dice": 0.9389,
+      "status": "pass"
+    },
+    {
+      "stem": "309",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/309.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/309.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/309.png",
+      "dice": 0.8914,
+      "status": "pass"
+    },
+    {
+      "stem": "311",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/311.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/311.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/311.png",
+      "dice": 0.8993,
+      "status": "pass"
+    },
+    {
+      "stem": "315",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/315.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/315.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/315.png",
+      "dice": 0.9824,
+      "status": "pass"
+    },
+    {
+      "stem": "318",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/318.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/318.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/318.png",
+      "dice": 0.8962,
+      "status": "pass"
+    },
+    {
+      "stem": "327",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/327.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/327.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/327.png",
+      "dice": 0.967,
+      "status": "pass"
+    },
+    {
+      "stem": "328",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/328.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/328.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/328.png",
+      "dice": 0.9058,
+      "status": "pass"
+    },
+    {
+      "stem": "33",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/33.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/33.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/33.png",
+      "dice": 0.9706,
+      "status": "pass"
+    },
+    {
+      "stem": "34",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/34.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/34.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/34.png",
+      "dice": 0.9541,
+      "status": "pass"
+    },
+    {
+      "stem": "344",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/344.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/344.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/344.png",
+      "dice": 0.9691,
+      "status": "pass"
+    },
+    {
+      "stem": "346",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/346.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/346.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/346.png",
+      "dice": 0.962,
+      "status": "pass"
+    },
+    {
+      "stem": "351",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/351.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/351.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/351.png",
+      "dice": 0.6584,
+      "status": "pass"
+    },
+    {
+      "stem": "355",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/355.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/355.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/355.png",
+      "dice": 0.7817,
+      "status": "pass"
+    },
+    {
+      "stem": "356",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/356.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/356.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/356.png",
+      "dice": 0.826,
+      "status": "pass"
+    },
+    {
+      "stem": "368",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/368.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/368.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/368.png",
+      "dice": 0.8101,
+      "status": "pass"
+    },
+    {
+      "stem": "373",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/373.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/373.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/373.png",
+      "dice": 0.9276,
+      "status": "pass"
+    },
+    {
+      "stem": "378",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/378.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/378.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/378.png",
+      "dice": 0.9092,
+      "status": "pass"
+    },
+    {
+      "stem": "379",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/379.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/379.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/379.png",
+      "dice": 0.9162,
+      "status": "pass"
+    },
+    {
+      "stem": "38",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/38.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/38.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/38.png",
+      "dice": 0.9588,
+      "status": "pass"
+    },
+    {
+      "stem": "384",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/384.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/384.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/384.png",
+      "dice": 0.9647,
+      "status": "pass"
+    },
+    {
+      "stem": "385",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/385.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/385.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/385.png",
+      "dice": 0.955,
+      "status": "pass"
+    },
+    {
+      "stem": "390",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/390.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/390.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/390.png",
+      "dice": 0.9233,
+      "status": "pass"
+    },
+    {
+      "stem": "392",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/392.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/392.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/392.png",
+      "dice": 0.9306,
+      "status": "pass"
+    },
+    {
+      "stem": "398",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/398.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/398.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/398.png",
+      "dice": 0.9633,
+      "status": "pass"
+    },
+    {
+      "stem": "4",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/4.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/4.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/4.png",
+      "dice": 0.9612,
+      "status": "pass"
+    },
+    {
+      "stem": "400",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/400.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/400.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/400.png",
+      "dice": 0.9597,
+      "status": "pass"
+    },
+    {
+      "stem": "401",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/401.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/401.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/401.png",
+      "dice": 0.9727,
+      "status": "pass"
+    },
+    {
+      "stem": "41",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/41.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/41.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/41.png",
+      "dice": 0.8409,
+      "status": "pass"
+    },
+    {
+      "stem": "422",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/422.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/422.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/422.png",
+      "dice": 0.9273,
+      "status": "pass"
+    },
+    {
+      "stem": "431",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/431.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/431.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/431.png",
+      "dice": 0.8633,
+      "status": "pass"
+    },
+    {
+      "stem": "433",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/433.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/433.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/433.png",
+      "dice": 0.9005,
+      "status": "pass"
+    },
+    {
+      "stem": "437",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/437.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/437.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/437.png",
+      "dice": 0.8334,
+      "status": "pass"
+    },
+    {
+      "stem": "440",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/440.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/440.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/440.png",
+      "dice": 0.6049,
+      "status": "pass"
+    },
+    {
+      "stem": "443",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/443.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/443.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/443.png",
+      "dice": 0.6783,
+      "status": "pass"
+    },
+    {
+      "stem": "445",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/445.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/445.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/445.png",
+      "dice": 0.8225,
+      "status": "pass"
+    },
+    {
+      "stem": "446",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/446.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/446.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/446.png",
+      "dice": 0.7909,
+      "status": "pass"
+    },
+    {
+      "stem": "449",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/449.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/449.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/449.png",
+      "dice": 0.7948,
+      "status": "pass"
+    },
+    {
+      "stem": "46",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/46.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/46.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/46.png",
+      "dice": 0.9407,
+      "status": "pass"
+    },
+    {
+      "stem": "464",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/464.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/464.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/464.png",
+      "dice": 0.8301,
+      "status": "pass"
+    },
+    {
+      "stem": "467",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/467.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/467.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/467.png",
+      "dice": 0.7806,
+      "status": "pass"
+    },
+    {
+      "stem": "47",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/47.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/47.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/47.png",
+      "dice": 0.974,
+      "status": "pass"
+    },
+    {
+      "stem": "472",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/472.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/472.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/472.png",
+      "dice": 0.9129,
+      "status": "pass"
+    },
+    {
+      "stem": "474",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/474.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/474.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/474.png",
+      "dice": 0.8954,
+      "status": "pass"
+    },
+    {
+      "stem": "482",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/482.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/482.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/482.png",
+      "dice": 0.9406,
+      "status": "pass"
+    },
+    {
+      "stem": "485",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/485.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/485.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/485.png",
+      "dice": 0.843,
+      "status": "pass"
+    },
+    {
+      "stem": "495",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/495.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/495.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/495.png",
+      "dice": 0.9665,
+      "status": "pass"
+    },
+    {
+      "stem": "497",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/497.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/497.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/497.png",
+      "dice": 0.9329,
+      "status": "pass"
+    },
+    {
+      "stem": "505",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/505.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/505.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/505.png",
+      "dice": 0.9389,
+      "status": "pass"
+    },
+    {
+      "stem": "508",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/508.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/508.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/508.png",
+      "dice": 0.955,
+      "status": "pass"
+    },
+    {
+      "stem": "519",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/519.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/519.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/519.png",
+      "dice": 0.9138,
+      "status": "pass"
+    },
+    {
+      "stem": "52",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/52.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/52.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/52.png",
+      "dice": 0.9123,
+      "status": "pass"
+    },
+    {
+      "stem": "521",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/521.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/521.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/521.png",
+      "dice": 0.8882,
+      "status": "pass"
+    },
+    {
+      "stem": "525",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/525.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/525.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/525.png",
+      "dice": 0.9236,
+      "status": "pass"
+    },
+    {
+      "stem": "529",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/529.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/529.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/529.png",
+      "dice": 0.885,
+      "status": "pass"
+    },
+    {
+      "stem": "540",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/540.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/540.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/540.png",
+      "dice": 0.8724,
+      "status": "pass"
+    },
+    {
+      "stem": "548",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/548.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/548.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/548.png",
+      "dice": 0.7748,
+      "status": "pass"
+    },
+    {
+      "stem": "549",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/549.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/549.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/549.png",
+      "dice": 0.5999,
+      "status": "pass"
+    },
+    {
+      "stem": "551",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/551.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/551.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/551.png",
+      "dice": 0.7782,
+      "status": "pass"
+    },
+    {
+      "stem": "557",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/557.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/557.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/557.png",
+      "dice": 0.8375,
+      "status": "pass"
+    },
+    {
+      "stem": "56",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/56.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/56.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/56.png",
+      "dice": 0.6395,
+      "status": "pass"
+    },
+    {
+      "stem": "561",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/561.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/561.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/561.png",
+      "dice": 0.8482,
+      "status": "pass"
+    },
+    {
+      "stem": "571",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/571.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/571.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/571.png",
+      "dice": 0.8926,
+      "status": "pass"
+    },
+    {
+      "stem": "576",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/576.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/576.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/576.png",
+      "dice": 0.963,
+      "status": "pass"
+    },
+    {
+      "stem": "577",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/577.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/577.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/577.png",
+      "dice": 0.9463,
+      "status": "pass"
+    },
+    {
+      "stem": "6",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/6.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/6.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/6.png",
+      "dice": 0.9803,
+      "status": "pass"
+    },
+    {
+      "stem": "604",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/604.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/604.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/604.png",
+      "dice": 0.6531,
+      "status": "pass"
+    },
+    {
+      "stem": "610",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/610.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/610.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/610.png",
+      "dice": 0.8665,
+      "status": "pass"
+    },
+    {
+      "stem": "611",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/611.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/611.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/611.png",
+      "dice": 0.8525,
+      "status": "pass"
+    },
+    {
+      "stem": "63",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/63.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/63.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/63.png",
+      "dice": 0.4887,
+      "status": "pass"
+    },
+    {
+      "stem": "64",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/64.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/64.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/64.png",
+      "dice": 0.3683,
+      "status": "pass"
+    },
+    {
+      "stem": "67",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/67.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/67.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/67.png",
+      "dice": 0.5668,
+      "status": "pass"
+    },
+    {
+      "stem": "69",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/69.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/69.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/69.png",
+      "dice": 0.9696,
+      "status": "pass"
+    },
+    {
+      "stem": "81",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/81.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/81.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/81.png",
+      "dice": 0.9302,
+      "status": "pass"
+    },
+    {
+      "stem": "84",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/84.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/84.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/84.png",
+      "dice": 0.8983,
+      "status": "pass"
+    },
+    {
+      "stem": "97",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/97.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/97.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/97.png",
+      "dice": 0.3926,
+      "status": "pass"
+    },
+    {
+      "stem": "99",
+      "fake_img_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_images/99.png",
+      "fake_mask_path": "/content/drive/MyDrive/Project_Medical/Scenario2/fake_data/fake_masks/99.png",
+      "orig_mask_path": "/content/drive/MyDrive/Project_Medical/CVC_ClinicDB/PNG/Ground Truth/99.png",
+      "dice": 0.6029,
+      "status": "pass"
+    }
+  ]
+}

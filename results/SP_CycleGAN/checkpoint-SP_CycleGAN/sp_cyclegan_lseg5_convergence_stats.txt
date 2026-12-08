@@ -1,0 +1,23 @@
+========================================================
+      SP-CYCLEGAN FINAL CONVERGENCE ANALYSIS REPORT     
+========================================================
+
+Experiment Name : sp_cyclegan_lseg5
+Total Trained   : 211 Epochs
+
+--- Cấu trúc Loss thống kê chi tiết (Ablation Table Format) ---
+Loss Component Min Value      Max Value      Mean           Std Dev (sigma)
+---------------------------------------------------------------------------
+G_A            0.74311        0.88313        0.78669        0.02735        
+G_B            0.49341        0.72219        0.62782        0.04173        
+cyc_A          0.28050        1.70862        0.42039        0.19795        
+cyc_B          0.39968        2.21965        0.65245        0.27211        
+idt_A          0.12861        1.18076        0.25179        0.14773        
+idt_B          0.07392        0.76079        0.14393        0.09383        
+seg            0.32004        5.42558        0.67489        0.54427        
+D_A            0.07024        0.25668        0.11080        0.02544        
+D_B            0.04966        0.17299        0.06360        0.00933        
+
+--- Điểm hội tụ kiến trúc tối ưu (Best Keypoint Prediction) ---
+✔ Khuyến nghị checkpoint giữ cấu trúc Polyp tốt nhất: Epoch 208 (L_seg đạt cực tiểu toàn cục: 0.320038)
+========================================================

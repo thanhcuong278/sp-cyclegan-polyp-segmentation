@@ -4,6 +4,11 @@
 >
 > *Vietnamese Thesis Title: Nghiên cứu phương pháp sinh dữ liệu nội soi bằng Cycle-GAN kết hợp giám sát phân đoạn nhằm cải thiện phân đoạn polyp.*
 
+## Thesis & Presentation
+
+- **Undergraduate Thesis (PDF):** [Read Full Thesis (`thesis/thesis_sp_cyclegan_polyp_segmentation.pdf`)](thesis/thesis_sp_cyclegan_polyp_segmentation.pdf)
+- **Defense Slides (PPT):** [Download / View Slides (`thesis/defense_slides.pptx`)](thesis/defense_slides.pptx)
+
 ## 1. Overview & Motivation
 
 Deep learning models for endoscopic polyp segmentation often suffer severe performance degradation under **domain shift**—when a model trained on one clinical center/imaging system (`CVC-ClinicDB`) is deployed on another (`Kvasir-SEG`) with different lighting, color tones, and endoscope hardware.

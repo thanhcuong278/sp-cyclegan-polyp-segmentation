@@ -31,9 +31,9 @@ To address this without requiring manual pixel-level annotations in the target d
 
 ### SP-CycleGAN Training Convergence & Structure Preservation
 
-| Training Convergence Dashboard ($\lambda_{\text{seg}} = 5$) | Structure Preservation Check (`CVC` $\rightarrow$ `Kvasir-style`) | 
-| ----- | ----- | 
-|  |  | 
+| Training Convergence Dashboard ($\lambda_{\text{seg}} = 5$) | Structure Preservation Check (`CVC` $\rightarrow$ `Kvasir-style`) |
+| :---: | :---: |
+| ![SP-CycleGAN Scientific Dashboard](results/SP_CycleGAN/checkpoint-SP_CycleGAN/sp_cyclegan_lseg5_scientific_dashboard.png) | ![SP-CycleGAN Structure Preservation Check](results/SP_CycleGAN/checkpoint-SP_CycleGAN/structure_preservation_check.png) |
 
 ## 3. Key Quantitative Highlights
 
@@ -50,21 +50,17 @@ Adding SP-CycleGAN synthetic data (`Scenario 2`) substantially boosts zero-shot 
 
 ## 4. Experiment Process (Thesis-to-Artifact Mapping)
 
-| Stage / Experiment | Configuration Description | Notebook (`src/`) | Results Directory (`results/`) | 
-| ----- | ----- | ----- | ----- | 
-| **Stage 1: U-Net — Scenario 1** | Baseline trained on real `CVC-ClinicDB` only (also used as the frozen segmentation supervisor $S$ for SP-CycleGAN) | [`Unet_CVCdataset.ipynb`](src/UNet/Unet_CVCdataset.ipynb) | `results/Unet/Scenario1-Unet_CVCdataset/` | 
-| **Stage 2: SP-CycleGAN** | Train SP-CycleGAN ($\lambda_{\text{seg}} = 5$, 200 epochs) & generate Kvasir-style images ($N \in \{122, 244, 488\}$) | [`SP_CycleGAN.ipynb`](src/SP_CycleGAN/SP_CycleGAN.ipynb) | `results/SP_CycleGAN/checkpoint-SP_CycleGAN/`  `results/SP_CycleGAN/fake_data_output/` *(Release)* | 
-| **Stage 3: U-Net — Scenario 2** | Mixed training: real `CVC-ClinicDB` + synthetic ($N = 122, 244, 488$) | [`Unet_CVCdataset_mix.ipynb`](src/UNet/Unet_CVCdataset_mix.ipynb) | `results/Unet/Scenario2-Unet_CVCdataset_mix/checkpoints-N{122,244,488}/` | 
-| **Stage 4: U-Net++ — Scenario 1** | Baseline trained on real `CVC-ClinicDB` only | [`UnetPlusPlus_CVCdataset.ipynb`](src/UNet++/UnetPlusPlus_CVCdataset.ipynb) | `results/UnetPlusPlus/Scenario1-UnetPlusPlus_CVCdataset/` | 
-| **Stage 5: U-Net++ — Scenario 2 (Equal-Weighted DS)** | Mix $N=488$, equal-weighted Deep Supervision across branches, inference on the 4th branch ($L^4$) | [`UnetPlusPlus_CVCds_mix_equalWeighted_DS_Loss.ipynb`](src/UNet++/UnetPlusPlus_CVCds_mix_equalWeighted_DS_Loss.ipynb) | `results/UnetPlusPlus/Scenario2-UnetPlusPlus_CVCdataset_mix/checkpoints_DSequalWeightedLoss_N488/` | 
-| **Stage 6: U-Net++ — Scenario 2 (Weighted DS 1–4)** | Mix $N=488$, ablation across 4 Deep Supervision weighting schemes | [`UnetPlusPlus_CVCds_mix_Weighted_DS_Loss{1..4}.ipynb`](src/UNet++/UnetPlusPlus_CVCds_mix_Weighted_DS_Loss1.ipynb) | `results/UnetPlusPlus/Scenario2-UnetPlusPlus_CVCdataset_mix/checkpoints_DSweightedLoss{1..4}_N488/` | 
-| **Stage 7: U-Net++ — Scenario 2 (Weighted DS 5)** | Optimal Deep Supervision weighting evaluated across $N = 122, 244, 488$ | [`UnetPlusPlus_CVCds_mix_Weighted_DS_Loss5.ipynb`](src/UNet++/UnetPlusPlus_CVCds_mix_Weighted_DS_Loss5.ipynb) | `results/UnetPlusPlus/Scenario2-UnetPlusPlus_CVCdataset_mix/checkpoints_DSweightedLoss5_N{122,244,488}/` | 
+| Stage / Experiment | Configuration Description | Artifacts (`src/` & `results/`) |
+| :--- | :--- | :--- |
+| **Stage 1: U-Net (S1)** | Baseline on real `CVC-ClinicDB` (also serves as frozen segmentation supervisor $S$) | `UNet/Unet_CVCdataset.ipynb` · `Unet/Scenario1-Unet_CVCdataset/` |
+| **Stage 2: SP-CycleGAN** | Train SP-CycleGAN ($\lambda_{\text{seg}} = 5$, 200 epochs) & generate synthetic images ($N \in \{122, 244, 488\}$) | `SP_CycleGAN/SP_CycleGAN.ipynb` · `SP_CycleGAN/{checkpoint-SP_CycleGAN, fake_data_output}/` |
+| **Stage 3: U-Net (S2)** | Mixed training: real `CVC-ClinicDB` + synthetic ($N = 122, 244, 488$) | `UNet/Unet_CVCdataset_mix.ipynb` · `Unet/Scenario2-Unet_CVCdataset_mix/` |
+| **Stage 4: U-Net++ (S1)** | Baseline on real `CVC-ClinicDB` only | `UNet++/UnetPlusPlus_CVCdataset.ipynb` · `UnetPlusPlus/Scenario1-UnetPlusPlus_CVCdataset/` |
+| **Stage 5: U-Net++ (S2 — Equal DS)** | Mix $N=488$, equal-weighted Deep Supervision, inference on $L^4$ | `UNet++/UnetPlusPlus_CVCds_mix_equalWeighted_DS_Loss.ipynb` · `checkpoints-DSequalWeighedLoss_N488/` |
+| **Stage 6: U-Net++ (S2 — Weighted DS 1–4)** | Mix $N=488$, ablation across 4 Deep Supervision weighting schemes | `UNet++/UnetPlusPlus_CVCds_mix_Weighted_DS_Loss{1..4}.ipynb` · `checkpoints_DSweightedLoss{1..4}_N488/` |
+| **Stage 7: U-Net++ (S2 — Weighted DS 5)** | Optimal Deep Supervision weighting across $N = 122, 244, 488$ | `UNet++/UnetPlusPlus_CVCds_mix_Weighted_DS_Loss5.ipynb` · `checkpoints_DSweightedLoss5_N{122,244,488}/` |
 
-**Deterministic Split Manifests (Anti-Data-Leakage):**
-
-* `src/UNet/dataset_splits.json`
-
-* `src/UNet++/scenario2_splits.json`
+**Deterministic Split Manifests (Anti-Data-Leakage):** `src/UNet/dataset_splits.json`, `src/UNet++/scenario2_splits.json`
 
 ## 5. Datasets
 
@@ -72,13 +68,9 @@ Raw medical images are **not redistributed** in this repository to respect origi
 
 1. **CVC-ClinicDB** (Source Domain — 612 colonoscopy frames):
 
-   * Official Page (Grand Challenge): <https://polyp.grand-challenge.org/CVCClinicDB/>
-
    * Kaggle Mirror: <https://www.kaggle.com/datasets/balraj98/cvcclinicdb>
 
 2. **Kvasir-SEG** (Target Domain — 1,000 polyp images):
-
-   * Official Page (SimulaMet): <https://datasets.simula.no/kvasir-seg/>
 
    * Kaggle Mirror: <https://www.kaggle.com/datasets/debeshjha1/kvasirseg>
 
